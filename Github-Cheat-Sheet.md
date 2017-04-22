@@ -1,5 +1,3 @@
-# git-cheatsheet
-
 
 Remove last commit from remote git repository
 ```
