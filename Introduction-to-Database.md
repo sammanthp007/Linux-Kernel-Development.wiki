@@ -41,22 +41,21 @@ The collection of data rows returned by a query.
 ### data quality
 A comprehensive approach to ensuring the accuracy, validity, and timeliness of data.
 
-### single-user database
+### Single-user database
 A database that supports only one user at a time.
-### desktop database
+### Desktop database
 A single-user database that runs on a personal computer.
-### multiuser database
+### Multiuser database
 A database that supports multiple concurrent users.
-### workgroup database
+### Workgroup database
 A multiuser database that usually supports fewer than 50 users or is used for a specific department in an organization.
-### enterprise database
+### Enterprise database
 The overall company data representation, which provides support for present and expected future needs.
-### centralized database
+### Centralized database
 A database located at a single site.
-distributed database
+### Distributed database
 A logically related database that is stored in two or more physically independent sites.
-cloud database
-A database that
-is created and maintained using cloud services, such as Microsoft Azure or Amazon AWS.
-general-purpose database
+### Cloud database
+A database that is created and maintained using cloud services, such as Microsoft Azure or Amazon AWS.
+### General-purpose database
 A database that contains a wide variety of data used in multiple disciplines.
