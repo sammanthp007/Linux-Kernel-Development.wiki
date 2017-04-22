@@ -87,3 +87,15 @@ A set of tools and processes used to capture, collect, integrate, store, and ana
 - **Lack of security and limited data sharing**: Sharing data among multiple geographically dispersed users introduces a lot of security risks.  In terms of creating data management and reporting programs, security and data-sharing features are difficult to program and consequently are often omitted from a file system environment
 - **Extensive programming**
 
+### Structural dependence
+A data characteristic in which a change in the database schema affects data access, thus requiring changes in all access programs.
+### Structural independence
+A data characteristic in which changes in the database schema do not affect data access.
+### Data dependence
+A data condition in which data representation and manipulation are dependent on the physical data storage characteristics.
+### Data independence
+A condition in which data access is unaffected by changes in the physical data storage characteristics.
+### Logical data format
+The way a person views data within the context of a problem domain.
+### Physical data format
+The way a computer “sees” (stores) data.
