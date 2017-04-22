@@ -41,16 +41,21 @@ The collection of data rows returned by a query.
 ### data quality
 A comprehensive approach to ensuring the accuracy, validity, and timeliness of data.
 
+## Types of Database
+## 1. Based on Users
+|Single User | Multi User|
+| -----| ----- |
+
 ### Single-user database
 A database that supports only one user at a time.
-### Desktop database
-A single-user database that runs on a personal computer.
+- **Desktop database**: A single-user database that runs on a personal computer.
 ### Multiuser database
 A database that supports multiple concurrent users.
-### Workgroup database
-A multiuser database that usually supports fewer than 50 users or is used for a specific department in an organization.
-### Enterprise database
-The overall company data representation, which provides support for present and expected future needs.
+- **Workgroup database**: A multiuser database that usually supports fewer than 50 users or is used for a specific department in an organization.
+- **Enterprise database**: The overall company data representation, which provides support for present and expected future needs.
+## 2. Based on location
+|Centralized | Distributed| [Cloud] |
+| -----| ----- | ----|
 ### Centralized database
 A database located at a single site.
 ### Distributed database
@@ -60,7 +65,3 @@ A database that is created and maintained using cloud services, such as Microsof
 ### General-purpose database
 A database that contains a wide variety of data used in multiple disciplines.
 
-## Types of Database
-### Based on Users
-|Single User | Multi User|
-| -----| ----- |
