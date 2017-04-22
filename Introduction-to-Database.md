@@ -53,7 +53,7 @@ A comprehensive approach to ensuring the accuracy, validity, and timeliness of d
 | -----| ----- | ----|
 | A database located at a single site. | A logically related database that is stored in two or more physically independent sites. | A database that is created and maintained using cloud services, such as Microsoft Azure or Amazon AWS.|
 
-# 3. Based on type of Data stored
+## 3. Based on type of Data stored
 |General-purpose | Discipline-specific|
 | -----| ----- |
 | A database that contains a wide variety of data used in multiple disciplines. | A database that contains data focused on specific subject areas. |
@@ -65,10 +65,14 @@ A comprehensive approach to ensuring the accuracy, validity, and timeliness of d
 | Also called online transaction processing (OLTP) database, transactional database, or production database | Comprise two main components: a data warehouse and an online analytical processing front end. **Data warehouse** is a specialized database that stores historical and aggregated data in a format optimized for decision support. **Online analytical processing (OLAP)** is a set of tools that provide advanced data analysis for retrieving, processing, and modeling data from the data warehouse. |
 | For example, transactions such as product or service sales, payments, and supply purchases reflect critical day-to-day operations.| Such analysis typically requires extensive “data massaging” (data manipulation) to produce information on which to base pricing decisions, sales forecasts, market strategies, and so on. Analytical databases allow the end user to perform advanced analysis of business data using sophisticated tools. |
 
-
-
 ### Business intelligence
 A set of tools and processes used to capture, collect, integrate, store, and analyze data to support business decision making.
 
 ### Unstructured data
 Data that exists in its original, raw state; that is, in the format in which it was collected.
+
+## 5. Based on how the degree to which they are structured
+| Unstructured | Structured | Semi structured|
+| ----- | ----- | ----- |
+| Data that exists in its original, raw state; that is, in the format in which it was collected. | Data that has been formatted to facilitate storage, use, and information generation. | Data that has already been processed to some extent. |
+| Unstructured and semistructured data storage and management needs are being addressed through a new generation of databases known as XML data- bases. Extensible Markup Language (XML) is a special language used to represent and manipulate data elements in a textual format. An XML database supports the storage and management of semistructured XML data. |
