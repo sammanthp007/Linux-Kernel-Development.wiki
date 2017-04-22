@@ -1,9 +1,9 @@
 Binding 2 Types:
 1. Static: 2 Types
-    a. Implicit: 
+    * a. Implicit: 
         - Different namespace: @apple or %apple or $apple
         - Type inference: in c#, var a = 2 means a is an integer
-    b. Explicit
+    * Explicit
 2. Dynamic
 
 
