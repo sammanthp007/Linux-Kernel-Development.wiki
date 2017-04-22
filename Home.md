@@ -2,4 +2,4 @@ Welcome to the Linux-Kernel-Development wiki!
 
 Has Link to all things great and small
 
-[Github CheatSheet](git-cheatsheet)
+[Github CheatSheet](Github-Cheat-Sheet)
