@@ -62,6 +62,34 @@ A database located at a single site.
 A logically related database that is stored in two or more physically independent sites.
 ### Cloud database
 A database that is created and maintained using cloud services, such as Microsoft Azure or Amazon AWS.
+## 3. Based on type of data stored in them
+|General-purpose | Discipline-specific|
+| -----| ----- |
 ### General-purpose database
 A database that contains a wide variety of data used in multiple disciplines.
+### Discipline-specific database
+A database that contains data focused on specific subject areas.
 
+## 4. Based on how they will be used and on the time sensitivity of the information gathered from them
+|Operational | Analytical|
+| -----| ----- |
+| A database that is designed primarily to support a company’s day-to-day operations is classified as an operational database. | A database focused primarily on storing historical data and business metrics used for tactical or strategic decision making.  |
+| Also called online transaction processing (OLTP) database, transactional database, or production database | comprise two main components: a data warehouse and an online analytical processing front end. |
+| For example, transactions such as product or service sales, payments, and supply purchases reflect critical day-to-day operations.| Such analysis typically requires extensive “data massaging” (data manipulation) to produce information on which to base pricing decisions, sales forecasts, market strategies, and so on. Analytical databases allow the end user to perform advanced analysis of business data using sophisticated tools. |
+operational database
+A database designed primarily to support a company’s day-to-day operations. Also known as a transactional database, OLTP database, or production database.
+online transaction processing (OLTP) database
+See operational database.
+transactional database
+See operational database.
+production database
+See operational database.
+analytical database
+A database focused primarily on storing historical data and business metrics used for tactical or strategic decision making.
+data warehouse
+A specialized database that stores historical and aggregated data in a format optimized for decision support.
+online analytical processing (OLAP) A set of tools that provide advanced data analysis for retrieving, processing, and modeling data from the data warehouse.
+business intelligence
+A set of tools and processes used to capture, collect, integrate, store, and analyze data to support business decision making.
+unstructured data
+Data that exists in its original, raw state; that is, in the format in which it was collected.
