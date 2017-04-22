@@ -1,3 +1,6 @@
+## Binding
+Bindings can take place at language design time, language implementation time, compile time, load time, link time, or run time.
+
 Binding 2 Types:
 1. Static: 2 Types
     * a. Implicit: 
