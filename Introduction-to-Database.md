@@ -16,22 +16,22 @@ A process that focuses on data collection, storage, and retrieval. Common data m
 ### Metadata
 Data about data; that is, data about data characteristics and relationships. See also data dictionary.
 
-## Database management system (DBMS)
+### Database management system (DBMS)
 The collection of programs that manages the database structure and controls access to the data stored in the database.
 
-## Data inconsistency
+### Data inconsistency
 A condition in which different versions of the same data yield different (inconsistent) results.
 
-## Query
+### Query
 A question or task asked by an end user of a database in the form of SQL code. A specific request for data manipulation issued by the end user or the application to the DBMS.
 
-## Ad hoc query
+### Ad hoc query
 A “spur-of-the-moment” question.
 
-## Query result set
+### Query result set
 The collection of data rows returned by a query.
 
-## Roles and Advantages of DBMS
+### Roles and Advantages of DBMS
 - **Improved data sharing**: DBMS helps create an environment in which end users have better access to more and better-managed data. Such access makes it possible for end users to respond quickly to changes in their environment.
 - **Improved data security**
 - **Better data integration**: Wider access to well-managed data promotes an integrated view of the organization’s operations and a clearer view of the big picture.
