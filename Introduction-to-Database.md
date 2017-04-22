@@ -63,4 +63,4 @@ A database that contains a wide variety of data used in multiple disciplines.
 ## Types of Database
 ### Based on Users
 |Single User | Multi User|
-----------
+| -----| ----- |
