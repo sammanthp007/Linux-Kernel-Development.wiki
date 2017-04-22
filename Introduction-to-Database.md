@@ -86,7 +86,13 @@ A set of tools and processes used to capture, collect, integrate, store, and ana
 - **Complex system administration** : Even a simple file system with a few  files requires creating and maintaining several  file management programs
 - **Lack of security and limited data sharing**: Sharing data among multiple geographically dispersed users introduces a lot of security risks.  In terms of creating data management and reporting programs, security and data-sharing features are difficult to program and consequently are often omitted from a file system environment
 - **Extensive programming**
-- **Structural and Data dependence**
+- **Structural and Data dependence**: Terminologies:
+  1. Structural dependence: A data characteristic in which a change in the database schema affects data access, thus requiring changes in all access programs.
+  2. Structural independence: A data characteristic in which changes in the database schema do not affect data access.
+  3. Data dependence: A data condition in which data representation and manipulation are dependent on the physical data storage characteristics
+  4. Data independence: A condition in which data access is unaffected by changes in the physical data storage characteristics.
+  5. Logical data format: The way a person views data within the context of a problem domain.
+  6. Physical data format: The way a computer “sees” (stores) data.
 - **Data Redundancy**: Sets stage for
   1. Poor data security
   2. Data entry-error
@@ -97,16 +103,5 @@ A set of tools and processes used to capture, collect, integrate, store, and ana
   2. Deleting
   3. Inserting
   
+# Database
 
-### Structural dependence
-A data characteristic in which a change in the database schema affects data access, thus requiring changes in all access programs.
-### Structural independence
-A data characteristic in which changes in the database schema do not affect data access.
-### Data dependence
-A data condition in which data representation and manipulation are dependent on the physical data storage characteristics.
-### Data independence
-A condition in which data access is unaffected by changes in the physical data storage characteristics.
-### Logical data format
-The way a person views data within the context of a problem domain.
-### Physical data format
-The way a computer “sees” (stores) data.
