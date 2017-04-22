@@ -1,6 +1,6 @@
 Welcome to the Linux-Kernel-Development wiki!
 
-Has Link to all things great and small
+Table of content:
 
 [Github CheatSheet](Github-Cheat-Sheet)
 
