@@ -51,13 +51,8 @@ A comprehensive approach to ensuring the accuracy, validity, and timeliness of d
 ## 2. Based on location
 |Centralized | Distributed| [Cloud] |
 | -----| ----- | ----|
-### Centralized database
-A database located at a single site.
-### Distributed database
-A logically related database that is stored in two or more physically independent sites.
-### Cloud database
-A database that is created and maintained using cloud services, such as Microsoft Azure or Amazon AWS.
-## 3. Based on type of data stored in them
+| A database located at a single site. | A logically related database that is stored in two or more physically independent sites. | A database that is created and maintained using cloud services, such as Microsoft Azure or Amazon AWS.|
+
 |General-purpose | Discipline-specific|
 | -----| ----- |
 ### General-purpose database
