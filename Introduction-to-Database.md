@@ -129,5 +129,11 @@ A set of tools and processes used to capture, collect, integrate, store, and ana
 
 ```
 Why a Spreadsheet Is Not a Database
-While a spreadsheet allows for the manipulation of data in a tabular format, it does not support even the most basic database functionality such as support for self-documentation through metadata, enforcement of data types or domains to ensure consistency of data within a col- umn, de ned relationships among tables, or constraints to ensure consistency of data across related tables. Most users lack the necessary training to recognize the limitations of spread- sheets for these types of tasks.
+While a spreadsheet allows for the manipulation of data in a tabular format, 
+it does not support even the most basic database functionality such as support 
+for self-documentation through metadata, enforcement of data types or domains 
+to ensure consistency of data within a col- umn, de ned relationships among tables, 
+or constraints to ensure consistency of data across related tables. Most users lack 
+the necessary training to recognize the limitations of spread- sheets for these 
+types of tasks.
 ```
