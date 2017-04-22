@@ -45,14 +45,9 @@ A comprehensive approach to ensuring the accuracy, validity, and timeliness of d
 ## 1. Based on Users
 |Single User | Multi User|
 | -----| ----- |
+| A database that supports only one user at a time. | A database that supports multiple concurrent users. |
+| **Desktop database**: A single-user database that runs on a personal computer. | - **Workgroup database**: A multiuser database that usually supports fewer than 50 users or is used for a specific department in an organization. - **Enterprise database**: The overall company data representation, which provides support for present and expected future needs. |
 
-### Single-user database
-A database that supports only one user at a time.
-- **Desktop database**: A single-user database that runs on a personal computer.
-### Multiuser database
-A database that supports multiple concurrent users.
-- **Workgroup database**: A multiuser database that usually supports fewer than 50 users or is used for a specific department in an organization.
-- **Enterprise database**: The overall company data representation, which provides support for present and expected future needs.
 ## 2. Based on location
 |Centralized | Distributed| [Cloud] |
 | -----| ----- | ----|
