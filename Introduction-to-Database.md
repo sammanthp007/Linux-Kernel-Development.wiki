@@ -75,4 +75,4 @@ Data that exists in its original, raw state; that is, in the format in which it 
 | Unstructured | Structured | Semi structured|
 | ----- | ----- | ----- |
 | Data that exists in its original, raw state; that is, in the format in which it was collected. | Data that has been formatted to facilitate storage, use, and information generation. | Data that has already been processed to some extent. |
-| Unstructured and semistructured data storage and management needs are being addressed through a new generation of databases known as XML data- bases. Extensible Markup Language (XML) is a special language used to represent and manipulate data elements in a textual format. An XML database supports the storage and management of semistructured XML data. |
+| Unstructured and semistructured data storage and management needs are being addressed through a new generation of databases known as XML data- bases. Extensible Markup Language (XML) is a special language used to represent and manipulate data elements in a textual format. An XML database supports the storage and management of semistructured XML data. |||
