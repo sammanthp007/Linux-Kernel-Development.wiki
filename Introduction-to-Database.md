@@ -55,17 +55,17 @@ A comprehensive approach to ensuring the accuracy, validity, and timeliness of d
 
 |General-purpose | Discipline-specific|
 | -----| ----- |
-### General-purpose database
-A database that contains a wide variety of data used in multiple disciplines.
-### Discipline-specific database
-A database that contains data focused on specific subject areas.
+| A database that contains a wide variety of data used in multiple disciplines. | A database that contains data focused on specific subject areas. |
 
 ## 4. Based on how they will be used and on the time sensitivity of the information gathered from them
 |Operational | Analytical|
 | -----| ----- |
 | A database that is designed primarily to support a company’s day-to-day operations is classified as an operational database. | A database focused primarily on storing historical data and business metrics used for tactical or strategic decision making.  |
-| Also called online transaction processing (OLTP) database, transactional database, or production database | comprise two main components: a data warehouse and an online analytical processing front end. |
+
+| Also called online transaction processing (OLTP) database, transactional database, or production database | Comprise two main components: a data warehouse and an online analytical processing front end. |
+
 | For example, transactions such as product or service sales, payments, and supply purchases reflect critical day-to-day operations.| Such analysis typically requires extensive “data massaging” (data manipulation) to produce information on which to base pricing decisions, sales forecasts, market strategies, and so on. Analytical databases allow the end user to perform advanced analysis of business data using sophisticated tools. |
+
 operational database
 A database designed primarily to support a company’s day-to-day operations. Also known as a transactional database, OLTP database, or production database.
 online transaction processing (OLTP) database
