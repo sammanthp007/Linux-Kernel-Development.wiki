@@ -4,5 +4,7 @@ The final [project for CSCI 432: Database System can be found here](https://gith
 
 ## Table of content
 
-[Data Models](Data-Models)
+[1. Introduction](Introduction To Database)
+
+[2. Data Models](Data-Models)
 
