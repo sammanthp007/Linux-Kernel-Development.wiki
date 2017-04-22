@@ -38,3 +38,25 @@ The collection of data rows returned by a query.
 - **Minimized data inconsistency**
 - **Improved data access**: Using ad hoc queries and getting query result set.
 
+### data quality
+A comprehensive approach to ensuring the accuracy, validity, and timeliness of data.
+
+### single-user database
+A database that supports only one user at a time.
+### desktop database
+A single-user database that runs on a personal computer.
+### multiuser database
+A database that supports multiple concurrent users.
+### workgroup database
+A multiuser database that usually supports fewer than 50 users or is used for a specific department in an organization.
+### enterprise database
+The overall company data representation, which provides support for present and expected future needs.
+### centralized database
+A database located at a single site.
+distributed database
+A logically related database that is stored in two or more physically independent sites.
+cloud database
+A database that
+is created and maintained using cloud services, such as Microsoft Azure or Amazon AWS.
+general-purpose database
+A database that contains a wide variety of data used in multiple disciplines.
