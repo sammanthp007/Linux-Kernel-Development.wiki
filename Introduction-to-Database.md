@@ -59,3 +59,8 @@ A logically related database that is stored in two or more physically independen
 A database that is created and maintained using cloud services, such as Microsoft Azure or Amazon AWS.
 ### General-purpose database
 A database that contains a wide variety of data used in multiple disciplines.
+
+## Types of Database
+### Based on Users
+|Single User | Multi User|
+----------
