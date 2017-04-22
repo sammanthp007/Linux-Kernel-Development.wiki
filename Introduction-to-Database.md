@@ -105,3 +105,29 @@ A set of tools and processes used to capture, collect, integrate, store, and ana
   
 # Database
 
+### Five components of Database System:
+1. Hardware
+2. Software
+3. People
+  a. System Administrators
+  b. Database Administrators
+  c. Database Designer
+  d. System Analysts and Programmers:  They design and create the data-entry screens, reports, and procedures through which end users access and manipulate the database’s data.
+  e. End user
+
+### Functions of DBMS:
+1. **Data dictionary management**: DBMS stores definitions of the data elements and their relationships (metadata) in a data dictionary. Data dictionary -> component of DBMS that stores metadata.
+2. **Data storage management**: The DBMS creates and manages the complex structures required for data storage, thus relieving you from the difficult task of defining and programming the physical data characteristics.
+  a. Performance Tuning: Activities that make a database perform more efficiently in terms of storage and access speed.
+3. **Data transformation and presentation**: Logical to Physical data format
+4. **Security management**
+5. **Multiuser access control**
+6. **Backup and recovery management**
+7. **Data integrity management**
+8. **Database access languages and application programming interfaces**: The DBMS provides data access through a query language
+9. **Database communication interfaces**: A current-generation DBMS accepts end-user requests via multiple, different network environments
+
+```
+Why a Spreadsheet Is Not a Database
+While a spreadsheet allows for the manipulation of data in a tabular format, it does not support even the most basic database functionality such as support for self-documentation through metadata, enforcement of data types or domains to ensure consistency of data within a col- umn, de ned relationships among tables, or constraints to ensure consistency of data across related tables. Most users lack the necessary training to recognize the limitations of spread- sheets for these types of tasks.
+```
