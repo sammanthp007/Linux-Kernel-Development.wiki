@@ -68,11 +68,27 @@ A comprehensive approach to ensuring the accuracy, validity, and timeliness of d
 ### Business intelligence
 A set of tools and processes used to capture, collect, integrate, store, and analyze data to support business decision making.
 
-### Unstructured data
-Data that exists in its original, raw state; that is, in the format in which it was collected.
-
 ## 5. Based on how the degree to which they are structured
 | Unstructured | Structured | Semi structured|
 | ----- | ----- | ----- |
 | Data that exists in its original, raw state; that is, in the format in which it was collected. | Data that has been formatted to facilitate storage, use, and information generation. | Data that has already been processed to some extent. |
-| Unstructured and semistructured data storage and management needs are being addressed through a new generation of databases known as XML data- bases. Extensible Markup Language (XML) is a special language used to represent and manipulate data elements in a textual format. An XML database supports the storage and management of semistructured XML data. |||
+| Unstructured and semistructured data storage and management needs are being addressed through a new generation of databases known as XML databases. An XML database supports the storage and management of semistructured XML data. |||
+
+## Importance of Database
+1. Remove redundancy
+2. Select queries
+3. Update data
+4. Calculation
+
+## Shortcomings of File System Data Processing
+
+• Lengthy development times. The first and most glaring problem with the file system approach is that even the simplest data-retrieval task requires extensive programming. With the older file systems, programmers had to specify what must be done and how to do it. As you will learn in upcoming chapters, modern databases use a nonprocedural data manipulation language that allows the user to specify what must be done without specifying how.
+• Difficulty of getting quick answers.  e need to write programs to produce even the simplest reports makes ad hoc queries impossible. Harried DP specialists who worked with mature  le systems o en received numerous requests for new reports.  ey were o en forced to say that the report will be ready “next week” or even “next month.” If you need the information now, getting it next week or next month will not serve your information needs.
+• Complex system administration. System administration becomes more di cult as the number of  les in the system expands. Even a simple  le system with a few  les requires creating and maintaining several  le management programs. Each  le must have its own  le management programs that allow the user to add, modify, and delete records; to list the  le contents; and to generate reports. Because ad hoc queries are not possible, the  le reporting programs can multiply quickly.  e problem is com- pounded by the fact that each department in the organization “owns” its data by creating its own  les.
+• Lack of security and limited data sharing. Another fault of a  le system data repos- itory is a lack of security and limited data sharing. Data sharing and security
+Copyright 2017 Cengage Learning. All Rights Reserved. May not be copied, scanned, or duplicated, in whole or in part. Due to electronic rights, some third party content may be suppressed from the eBook and/or eChapter(s). Editorial review has deemed that any suppressed content does not materially affect the overall learning experience. Cengage Learning reserves the right to remove additional content at any time if subsequent rights restrictions require it.
+are closely related. Sharing data among multiple geographically dispersed users introduces a lot of security risks. In terms of spreadsheet data, while many spread- sheet programs provide rudimentary security options, they are not always used, and even when they are, they are insu cient for robust data sharing among users. In terms of creating data management and reporting programs, security and data-sharing features are di cult to program and consequently are o en omitted from a  le system environment. Such features include e ective password protec- tion, the ability to lock out parts of  les or parts of the system itself, and other mea- sures designed to safeguard data con dentiality. Even when an attempt is made to improve system and data security, the security devices tend to be limited in scope and e ectiveness.
+• Extensive programming. Making changes to an existing  le structure can be di cult in a  le system environment. For example, changing just one  eld in the original CUSTOMER  le would require a program that:
+1. Reads a record from the original  le.
+2. Transformstheoriginaldatatoconformtothenewstructure’sstoragerequirements. 3. Writes the transformed data into the new  le structure.
+4. Repeats the preceding steps for each record in the original  le.
