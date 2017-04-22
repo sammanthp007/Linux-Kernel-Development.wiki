@@ -53,6 +53,7 @@ A comprehensive approach to ensuring the accuracy, validity, and timeliness of d
 | -----| ----- | ----|
 | A database located at a single site. | A logically related database that is stored in two or more physically independent sites. | A database that is created and maintained using cloud services, such as Microsoft Azure or Amazon AWS.|
 
+# 3. Based on type of Data stored
 |General-purpose | Discipline-specific|
 | -----| ----- |
 | A database that contains a wide variety of data used in multiple disciplines. | A database that contains data focused on specific subject areas. |
@@ -61,12 +62,10 @@ A comprehensive approach to ensuring the accuracy, validity, and timeliness of d
 |Operational | Analytical|
 | -----| ----- |
 | A database that is designed primarily to support a company’s day-to-day operations is classified as an operational database. | A database focused primarily on storing historical data and business metrics used for tactical or strategic decision making.  |
-
 | Also called online transaction processing (OLTP) database, transactional database, or production database | Comprise two main components: a data warehouse and an online analytical processing front end. |
-
 | For example, transactions such as product or service sales, payments, and supply purchases reflect critical day-to-day operations.| Such analysis typically requires extensive “data massaging” (data manipulation) to produce information on which to base pricing decisions, sales forecasts, market strategies, and so on. Analytical databases allow the end user to perform advanced analysis of business data using sophisticated tools. |
 
-operational database
+# operational database
 A database designed primarily to support a company’s day-to-day operations. Also known as a transactional database, OLTP database, or production database.
 online transaction processing (OLTP) database
 See operational database.
