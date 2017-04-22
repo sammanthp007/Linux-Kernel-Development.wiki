@@ -86,6 +86,17 @@ A set of tools and processes used to capture, collect, integrate, store, and ana
 - **Complex system administration** : Even a simple file system with a few  files requires creating and maintaining several  file management programs
 - **Lack of security and limited data sharing**: Sharing data among multiple geographically dispersed users introduces a lot of security risks.  In terms of creating data management and reporting programs, security and data-sharing features are difficult to program and consequently are often omitted from a file system environment
 - **Extensive programming**
+- **Structural and Data dependence**
+- **Data Redundancy**: Sets stage for
+  1. Poor data security
+  2. Data entry-error
+  3. Data inconsistency
+  4. Data integrity
+- **Data Anomaly**: Reasons
+  1. Updating
+  2. Deleting
+  3. Inserting
+  
 
 ### Structural dependence
 A data characteristic in which a change in the database schema affects data access, thus requiring changes in all access programs.
