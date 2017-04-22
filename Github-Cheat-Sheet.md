@@ -1,3 +1,4 @@
+### Working with commits
 
 Remove last commit from remote git repository
 ```
