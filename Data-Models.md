@@ -9,6 +9,14 @@ A representation, usually graphic, of a complex “real-world” data structure.
 ### Business Rules
 Brief, precise, and unambiguous description of policy, procedure, and principle 
 
+### Why Business Rules
+- Help standardize company’s view of data
+- Communications tool between users and designers
+- Allow designer to:
+  - Understand the nature, role, scope of data, and business processes
+  - Develop appropriate relationship participation rules and constraints
+  - Create an accurate data model
+
 ### Translating Business Rules into Data Model Components
 * Nouns translate into entities
 * Verbs translate into relationships among entities
