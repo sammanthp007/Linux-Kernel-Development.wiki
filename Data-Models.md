@@ -24,3 +24,9 @@ Brief, precise, and unambiguous description of policy, procedure, and principle
 * Questions to identify the relationship type
 * How many instances of B are related to one instance of A?
 * How many instances of A are related to one instance of B?
+
+### Naming convention
+- Entity names 
+  - Required to: Be descriptive of the objects in the business environment
+  - Use terminology that is familiar to the **users**
+- Attribute name - Required to be descriptive of the data represented by the attribute 
