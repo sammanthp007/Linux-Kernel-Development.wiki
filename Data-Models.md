@@ -29,4 +29,17 @@ Brief, precise, and unambiguous description of policy, procedure, and principle
 - Entity names 
   - Required to: Be descriptive of the objects in the business environment
   - Use terminology that is familiar to the **users**
-- Attribute name - Required to be descriptive of the data represented by the attribute 
+- Attribute name - Required to be descriptive of the data represented by the attribute
+
+### Schema
+Whole database as seen by database administrator
+
+### Subschema
+Portion of a database as seen by application program.
+
+#### Data Definition Language, Data Manipulation Language
+
+### Relational Database Model
+- Performs basic functions provided by the hierarchical and network DBMS systems
+- Makes the relational data model easier to understand and implement
+- Hides the complexities of the relational model from the user
