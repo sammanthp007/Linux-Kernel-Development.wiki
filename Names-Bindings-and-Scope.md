@@ -1,3 +1,9 @@
+## Variables
+It is possible to have the same variable to be associated with different addresses at different times during the execution of the program. For example, if a subprogram is called from different programs, the same variable is instantiated with different address.
+
+It is possible to have multiple variables that have the same address. When more than one variable name can be used to access the same memory location, the variables are called aliases.
+
+
 ## Binding
 Bindings can take place at language design time, language implementation time, compile time, load time, link time, or run time.
 
