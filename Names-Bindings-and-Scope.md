@@ -1,4 +1,8 @@
 ## Variables
+A variable can be characterized as a sextuple of attributes: (name, address, value, type, lifetime, and scope).
+
+The address of a variable is sometimes called its ­l-​­value, because the address is what is required when the name of a variable appears in the left side of an assignment.
+
 It is possible to have the same variable to be associated with different addresses at different times during the execution of the program. For example, if a subprogram is called from different programs, the same variable is instantiated with different address.
 
 It is possible to have multiple variables that have the same address. When more than one variable name can be used to access the same memory location, the variables are called aliases.
@@ -42,3 +46,15 @@ Explicit heap-dynamic variables are nameless (abstract) memory cells that are al
 4. Implicit heap-dynamic variable:
 
 The advantage of such variables is that they have the highest degree of flexibility, allowing highly generic code to be written. One disadvantage of implicit heap-dynamic variables is the run-time overhead of maintaining all the dynamic attributes, which could include array subscript types and ranges, among others. Another disadvantage is the loss of some error detection by the compiler.
+
+### Referencing environment
+The referencing environment of a statement is the collection of all variables that are visible in the statement.
+
+Two cases:
+1. Static scoping
+2. Dynamic scoping
+
+### Named constant
+A named constant is a variable that is bound to a value only once.
+
+The binding of a variable to a value at the time it is bound to storage is called **initialization**.
