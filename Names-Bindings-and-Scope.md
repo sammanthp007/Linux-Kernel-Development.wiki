@@ -7,7 +7,7 @@ It is possible to have multiple variables that have the same address. When more 
 ## Binding
 Bindings can take place at language design time, language implementation time, compile time, load time, link time, or run time.
 
-Binding 2 Types:
+Binding based on Type:
 1. Static: 2 Types
     * a. Implicit: 
         - Different namespace: @apple or %apple or $apple
@@ -25,10 +25,13 @@ Finally, languages that have dynamic type binding for variables are usually impl
 
 In reality, the names of variables are never bound to types. Names can be bound to variables and variables can be bound to types.
 
-Bindings:
+Bindings based on storage:
 1. Static variables
-2. Stack-dynamic variable:
+2. Stack-dynamic variable
+3. Implicit-heap binding
+4. Explicit-heap binding
 
+##### Stack-dynamic variable
 * The advantages of stack-dynamic variables are as follows: To be useful, at least in most cases, recursive subprograms require some form of dynamic local storage so that each active copy of the recursive subprogram has its own ver- sion of the local variables. These needs are conveniently met by stack-dynamic variables. Even in the absence of recursion, having stack-dynamic local storage for subprograms is not without merit, because all subprograms share the same memory space for their locals.
 * The disadvantages, relative to static variables, of stack-dynamic variables are the run-time overhead of allocation and deallocation, possibly slower accesses because indirect addressing is required, and the fact that subprograms cannot be history sensitive. The time required to allocate and deallocate stack- dynamic variables is not significant, because all of the stack-dynamic variables that are declared at the beginning of a subprogram are allocated and deallocated together, rather than by separate operations.
 
