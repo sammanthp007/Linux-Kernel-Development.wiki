@@ -12,3 +12,7 @@ A **generic subprogram** is one whose computation can be done on data of differe
 Parametrically polymorphic subprograms are often called generics.
 
 C++ template functions are instantiated implicitly either when the function is named in a call or when its address is taken with the & operation. 
+
+## Closure
+
+## Coroutine
