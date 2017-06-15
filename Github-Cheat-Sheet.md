@@ -25,7 +25,6 @@ Leave your current branch as is, create and checkout a new branch and keep all y
 git checkout -b <new-branch>
 ```
 
-
 Delete local branch
 ```
 git branch -d localbranch
@@ -42,3 +41,11 @@ Delete remote branch
 ```
 git push origin :remotebranch
 ```
+
+### Creating Pull Requests
+1. On GitHub, navigate to the main page of the repository.
+2. In the "Branch" menu, choose the branch that contains your commits.
+3. To the right of the Branch menu, click New pull request.
+4. Use the base branch dropdown menu to select the branch you'd like to merge your changes into, then use the compare branch drop-down menu to choose the topic branch you made your changes in.
+5. Type a title and description for your pull request.
+6. Click Create pull request.
