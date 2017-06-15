@@ -20,6 +20,12 @@ git push
 
 ### Working with local branch
 
+Leave your current branch as is, create and checkout a new branch and keep all your changes
+```
+git checkout -b <new-branch>
+```
+
+
 Delete local branch
 ```
 git branch -d localbranch
@@ -36,4 +42,3 @@ Delete remote branch
 ```
 git push origin :remotebranch
 ```
-
