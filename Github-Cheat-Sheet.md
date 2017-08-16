@@ -17,6 +17,10 @@ git commit
 git push
 ```
 
+# Deleting commits
+```
+https://ncona.com/2011/07/how-to-delete-a-commit-in-git-local-and-remote/
+```
 
 ### Working with local branch
 
