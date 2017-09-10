@@ -1,5 +1,5 @@
 **Find the size of the directory**
-
+---
 The command du "summarizes disk usage of each FILE, recursively for directories," e.g.,
 
 `du -hs /path/to/directory`
