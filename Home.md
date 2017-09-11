@@ -9,3 +9,7 @@ Welcome to the Linux-Kernel-Development wiki!
 [Structures of Programming Language](Structures-of-Programming-Language)
 
 [Database System](Database-System)
+
+[Terminal Commands](Terminal-Commands)
+
+[VirtualBox Setups](VirtualBox-Setups)
